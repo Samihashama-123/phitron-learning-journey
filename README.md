@@ -59,7 +59,7 @@ The course focuses on programming fundamentals, problem solving, data structures
 
 ## Repository Structure
 
-The repository is organized by programming language, course track, module, topic, and project.
+The repository is organized by programming language and course module to keep learning materials and practice solutions structured and easy to navigate.
 
 ```text
 phitron-learning-journey/
@@ -67,38 +67,18 @@ phitron-learning-journey/
 ├── README.md
 │
 ├── C-Program/
-│   ├── Module-1/
-│   ├── Module-2/
-│   ├── Module-2.5/
-│   ├── Module-3/
-│   ├── ...
-│   └── Contest/
 │
-├── Cpp-for-DSA/
-├── Data-Structures/
-├── Algorithms/
-│
-├── Competitive-Programming/
-│   ├── Codeforces/
-│   └── HackerRank/
-│
-├── Python-OOP/
-├── Database/
-├── Frontend-Development/
-├── Backend-Development/
-│
-├── Software-Engineering/
-│
-├── Projects/
-│   ├── Jira-Clone/
-│   └── Goodreads-Clone/
-│
-└── Resources/
-    └── Notes/
+└── CPP/
+    ├── Module-1/
+    ├── Module-2/
+    ├── Module-3/
+    ├── Module-3.5/
+    └── Module-4/
 ```
 
-*Additional folders and modules will be introduced as the corresponding coursework progresses.*
+Each module contains its corresponding C++ practice problems, exercises, and solutions.
 
+*New modules, topics, and learning resources will be added as the course progresses.*
 ---
 
 ## Competitive Programming
