@@ -67,16 +67,44 @@ phitron-learning-journey/
 ├── README.md
 │
 ├── C-Program/
+│   ├── Module-1/
+│   ├── Module-2/
+│   ├── Module-2.5/
+│   ├── Module-3/
+│   ├── ...
+│   └── Contest/
 │
 └── CPP/
-    ├── Module-1/
-    ├── Module-2/
-    ├── Module-3/
-    ├── Module-3.5/
-    └── Module-4/
+│   ├── Module-1/
+│    ├── Module-2/
+│    ├── Module-3/
+│    ├── Module-3.5/
+│    └── Module-4/
+│
+└── DSA/
+│    ├── Data-Structures/
+│    ├── Algorithms/
+│
+├── Competitive-Programming/
+│   ├── Codeforces/
+│   └── HackerRank/
+│
+├── Python-OOP/
+├── Database/
+├── Frontend-Development/
+├── Backend-Development/
+│
+├── Software-Engineering/
+│
+├── Projects/
+│   ├── Jira-Clone/
+│   └── Goodreads-Clone/
+│
+└── Resources/
+    └── Notes/
 ```
 
-Each module contains its corresponding C++ practice problems, exercises, and solutions.
+*Additional folders and modules will be introduced as the corresponding coursework progresses.*
 
 *New modules, topics, and learning resources will be added as the course progresses.*
 ---
