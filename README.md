@@ -75,7 +75,7 @@ phitron-learning-journey/
 │   └── Contest/
 │
 └── CPP/
-│   ├── Module-1/
+│    ├── Module-1/
 │    ├── Module-2/
 │    ├── Module-3/
 │    ├── Module-3.5/
@@ -83,6 +83,11 @@ phitron-learning-journey/
 │
 └── DSA/
 │    ├── Data-Structures/
+│    │   ├── Module-1/
+│    │   ├── Module-2/
+│    │   ├── Module-2.5/
+│    │   ├── Module-3/
+│    │   ├── ...
 │    ├── Algorithms/
 │
 ├── Competitive-Programming/
